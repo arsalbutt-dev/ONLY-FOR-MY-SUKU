@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Sukyna 🎂</title>
+  <style>
+    body{
+      margin:0;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background: linear-gradient(135deg, #0a0a0a, #1c1c1c);
+      background-size:400% 400%;
+      animation:grad 12s ease infinite;
+      color:#d4af37;
+      text-align:center;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:30px;
+    }
+    @keyframes grad{
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+    .card{max-width:850px;width:100%;padding:40px}
+    .cake{font-size:72px;animation:bounce 2s infinite}
+    @keyframes bounce{
+      0%,20%,50%,80%,100%{transform:translateY(0)}
+      40%{transform:translateY(-12px)}
+      60%{transform:translateY(-6px)}
+    }
+    .title{font-size:2.4rem;margin:10px 0 15px;animation:shine 3s infinite alternate}
+    @keyframes shine{
+      from{text-shadow:0 0 6px rgba(255,255,255,0.1)}
+      to{text-shadow:0 0 20px rgba(212,175,55,0.6)}
+    }
+    .fireworks{font-size:38px;margin-bottom:10px}
+    .message{font-size:1.15rem;line-height:1.8;color:#fff;margin-top:15px}
+    .footer{margin-top:18px;color:#aaa}
+    .nav{margin-top:20px}
+    .btn{
+      background:#d4af37;
+      border:none;
+      padding:10px 22px;
+      margin:5px;
+      border-radius:8px;
+      font-size:1rem;
+      cursor:pointer;
+      font-weight:600;
+    }
+    .btn:hover{background:#fff;color:#000}
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <!-- PAGE 1 -->
+    <section id="page1">
+      <div class="cake">🎂</div>
+      <div class="title">✨ Happy Birthday Sukyna ✨</div>
+      <div class="fireworks">🎆🎇🎉</div>
+      <div class="nav">
+        <button class="btn" onclick="nextPage()">Next ➡️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 2 Roast/Shikayat -->
+    <section id="page2" style="display:none">
+      <div class="title">Ye sab deserve tou ni karti tm lekin chalo khair hai</div>
+      <div class="fireworks"></div>
+      <div class="message">
+      Tum ye sab deserve nhi karti lekin tm meri zindagi ka wo hissa ho jo mery liye hamesha special rahega...tm mujhy meri sagi bhen sy bhi zaida pyari aur achi lagti...aur jb tk tum meri life main ho mera sab kuch tumhary liye hi ha...aur no matter tm bat karo ya na karo mein hamesha tumhary liye available rahun ga
+      </div>
+      <div class="nav">
+        <button class="btn" onclick="prevPage()">⬅️ Previous</button>
+        <button class="btn" onclick="nextPage()">Next ➡️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 3 Roast/Shikayat -->
+    <section id="page3" style="display:none">
+      <div class="title">JIJU KAB DHOOND RHI??</div>
+      <div class="fireworks">😂</div>
+      <div class="message">
+      Shaadi kab kar rhi...ab tou bhen 18 ki ho gyii...ya phrr kisi larki ky sath hi ahm ahm ye prsnl matter hai mein nhi bol rha...ab tou 18+ cheezain bhi dekh sakti ho (khair 18+ plus tou tm bachpan sy hi hogi ye bat mujhy 100% confirm ha)
+      </div>
+      <div class="nav">
+        <button class="btn" onclick="prevPage()">⬅️ Previous</button>
+        <button class="btn" onclick="nextPage()">Next ➡️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 4 Roast/Funny -->
+    <section id="page4" style="display:none">
+      <div class="title">Aur Treat Ka Kya Scene Hai? 🍕</div>
+      <div class="fireworks"></div>
+      <div class="message">
+      Aur han iss bar treat ky bagair kam nhi chly ga har dafa treat ky bagair side ho jati...treat lazmi hai iss dafa warna gift ki umeed na rakhna mery sy phly treat do gi toh gift mily ga warna chuti karo...since tum meri achi bhen ho that's why zaida tou nhi tumhary liye sirf aik mandi khila dena...mazak kar rha sirf aik toffee khila do gi wo bhi chaly gi bss treat honi chahiye 
+      </div>
+      <div class="nav">
+        <button class="btn" onclick="prevPage()">⬅️ Previous</button>
+        <button class="btn" onclick="nextPage()">Next ➡️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 5 Emotional (English) -->
+    <section id="page5" style="display:none">
+      <div class="title">My Sister by Heart 💕</div>
+      <div class="fireworks">✨</div>
+      <div class="message">
+        Jokes apart...You are not only my best friend Sukyna you are also a sister by heart
+        From our countless conversations to the moments that only we understand, everything with you has been precious for me     
+        Honestly I can't imagine my life without you, my life is incomplete without your love and support    
+        You are one of those people who fixes everything just by standing by my side 🌸
+      </div>
+      <div class="nav">
+        <button class="btn" onclick="prevPage()">⬅️ Previous</button>
+        <button class="btn" onclick="nextPage()">Next ➡️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 6 Emotional (English) -->
+    <section id="page6" style="display:none">
+      <div class="title">A Special Prayer 🌸</div>
+      <div class="fireworks"></div>
+      <div class="message">
+       On this special day, I pray that Allah gives you endless happiness, peace, and success
+       May your heart always feel calm, your dreams come true, and your path stay bright
+       You truly deserve all the love in the world because you are one of the kindest and purest soul i know
+       💖
+      </div>
+      <div class="nav">
+        <button class="btn" onclick="prevPage()">⬅️ Previous</button>
+        <button class="btn" onclick="nextPage()">Next ➡️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 7 Emotional (English) -->
+    <section id="page7" style="display:none">
+      <div class="title">Forever With You 💖</div>
+      <div class="fireworks">🎆</div>
+      <div class="message">
+        Once again, happy birthday Sukyna! 🎂💖
+         You will always hold a special place in my heart
+         regardless of how much life changes or who comes and goes
+          I will always be here for you...thank you for being the best part of my life...you deserve the world sukyna
+      </div>
+      <div class="footer">With endless love, your special one 💝</div>
+      <div class="nav">
+        <button class="btn" onclick="prevPage()">⬅️ Previous</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    let current=1,total=7;
+    function showPage(n){
+      for(let i=1;i<=total;i++){
+        document.getElementById("page"+i).style.display=(i===n?"block":"none");
+      }
+    }
+    function nextPage(){if(current<total){current++;showPage(current)}}
+    function prevPage(){if(current>1){current--;showPage(current)}}
+    showPage(current);
+  </script>
+</body>
+</html>
